@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  padding-top: 80px; /* spazio per navbar */
+  font-family: Arial;
+}
+h1 {
+  text-align: center;
+  font-size: 40px;
+}
+
+/* NAVBAR */
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: black;
+  padding: 20px;
+}
+
+nav a {
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+}
+
+/* HOMEPAGE */
+
+.container {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.card {
+  width: 30%;
+  border: 1px solid gray;
+  padding: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+}
+
+/* ARTICOLO */
+
+.article {
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+}
+
+.article img {
+  width: 300px;
+}
+
+.article ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.descrizione {
+  padding: 20px;
+  font-size: 16px;
+}
+
+/* MEDIA */
+@media screen and (max-width: 400px) {
+  body {
+    background: linear-gradient(100deg, #455cc0, #5b2194);
+  }
+}
